@@ -31,6 +31,9 @@ def build(source, target):
     if (source / "LICENSE").is_file():
         paths.append(source / "LICENSE")
     for name in (
+        "honeymind-banner.svg",
+        "honeymind-logo.png",
+        "honeymind-social-preview.png",
         "01-honeymind-overview.png",
         "02-honeymind-incident-timeline.png",
         "03-honeymind-evidence-review.png",

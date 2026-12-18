@@ -1,32 +1,25 @@
-# HoneyMind: evidence-backed incident investigation
+<p align="center">
+  <img src="docs/assets/honeymind-banner.svg" alt="HoneyMind logo and evidence-focused honeypot banner" width="900">
+</p>
 
-HoneyMind is a local SSH/HTTP honeypot portfolio project. Analysts can trace
-observations to technique candidates, inspect uncertainty, and replay supported
-classifications without executing recorded input.
+<p align="center">
+  <a href="https://github.com/Uzumaki-MK4/HoneyMind/actions/workflows/ci.yml"><img src="https://github.com/Uzumaki-MK4/HoneyMind/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white" alt="Python 3.11, 3.12 and 3.13">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0D9488" alt="MIT license"></a>
+</p>
+
+HoneyMind is a local SSH and HTTP honeypot for investigating observations through evidence timelines, MITRE ATT&CK technique candidates and supported offline replay.
+
+[Logo mark](docs/assets/honeymind-logo.png) · [Social preview](docs/assets/honeymind-social-preview.png)
 
 ## Why HoneyMind
 
-A technique label is only useful when an analyst can inspect the observation
-behind it. HoneyMind connects simulated SSH/HTTP activity to evidence references,
-chronological timelines, uncertainty labels, and supported offline rule replay.
+A technique label is only useful when an analyst can inspect the observation behind it. HoneyMind connects simulated activity to evidence references, chronological timelines and uncertainty labels.
 
 - Simulated Linux shell and web persona with optional local Ollama responses.
 - Read-only SQLite investigation and synthetic evidence bundle review.
 - SHA-256 integrity checks and optional HMAC authentication.
-- Minimized persistence, sanitized exports, and explicit replay limitations.
-
-## Screenshots
-
-These are actual localhost application captures using synthetic activity only.
-Profile labels and risk scores are uncalibrated heuristics, not verified intent.
-
-![Synthetic overview showing four sessions and five observations](docs/assets/01-honeymind-overview.png)
-![SSH and HTTP timeline with technique candidates, evidence references, and a correlation hypothesis](docs/assets/02-honeymind-incident-timeline.png)
-![Evidence review with sanitized export and supported offline replay output](docs/assets/03-honeymind-evidence-review.png)
-
-The following is a custom implementation diagram, not an application screenshot.
-
-![Architecture diagram showing local inputs, stored observations, and analyst review](docs/assets/04-honeymind-architecture.png)
+- Minimized persistence, sanitized exports and explicit replay limitations.
 
 ```mermaid
 flowchart LR
@@ -42,9 +35,22 @@ flowchart LR
   Bundle --> Replay[Offline SSH rule replay]
 ```
 
+## Screenshots
+
+These are actual localhost application captures using synthetic activity only.
+Profile labels and risk scores are uncalibrated heuristics, not verified intent.
+
+![Synthetic overview showing four sessions and five observations](docs/assets/01-honeymind-overview.png)
+![SSH and HTTP timeline with technique candidates, evidence references, and a correlation hypothesis](docs/assets/02-honeymind-incident-timeline.png)
+![Evidence review with sanitized export and supported offline replay output](docs/assets/03-honeymind-evidence-review.png)
+
+The following is a custom implementation diagram, not an application screenshot.
+
+![Architecture diagram showing local inputs, stored observations, and analyst review](docs/assets/04-honeymind-architecture.png)
+
 ## Install and demonstrate
 
-Python 3.13 is locally tested. CI targets 3.11–3.13, pending remote execution.
+Python 3.13 was tested locally. GitHub Actions also passed on Python 3.11, 3.12 and 3.13 for the initial release.
 
 ```sh
 python3.13 -m venv .venv
@@ -114,8 +120,7 @@ honeypot without a separate operational security review.
 Durable review records, structured HTTP replay, independent licensed data,
 calibrated confidence, broader resource-exhaustion tests, and stronger runtime
 isolation testing remain future work. See NOTICE.md before redistribution.
-Screenshots are absent unless captured from an actual local session. No
-production-readiness or reliable attacker-identification claim is made.
+No production-readiness or reliable attacker-identification claim is made.
 
 ## Tests and packaging
 
@@ -149,4 +154,4 @@ another local service using ports 2222 or 8080. No firewall changes are needed.
 Original contributions are MIT licensed, copyright 2026 Kathiya Mayurdhvajsinh.
 See LICENSE and NOTICE.md. Dependencies retain their own licenses. Synthetic
 persona credentials are fake fixtures and must never be reused as real secrets.
-Remote CI and independent real-world detection validation remain unverified.
+Independent real-world detection validation remains unverified.

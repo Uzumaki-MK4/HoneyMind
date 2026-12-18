@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">HoneyMind</title>
+  <desc id="desc">Honeycomb shield logo beside the HoneyMind wordmark and evidence-focused honeypot tagline.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2c"/><stop offset="1" stop-color="#183449"/></linearGradient>
+    <pattern id="grid" width="64" height="56" patternUnits="userSpaceOnUse"><path d="M16 0H48L64 28 48 56H16L0 28Z" fill="none" stroke="#80c5c6" stroke-opacity=".10" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <path d="M850 0H1180Q1200 0 1200 20V300Q1200 320 1180 320H850Z" fill="url(#grid)"/>
+  <g transform="translate(72 46) scale(.91)">
+    <path d="M120 4 232 62v91c0 52-43 93-112 130C51 246 8 205 8 153V62L120 4Z" fill="#1e3851" stroke="#a8d8db" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m135 13 97 49-18 12-96-49Z" fill="#19c4b5"/>
+    <g fill="#76a7bb">
+      <path d="m120 43 23 13v26l-23 13-23-13V56Z"/>
+      <path d="m76 83 23 13v26l-23 13-23-13V96Z"/>
+      <path d="m164 83 23 13v26l-23 13-23-13V96Z"/>
+      <path d="m76 137 23 13v26l-23 13-23-13v-26Z"/>
+      <path d="m164 137 23 13v26l-23 13-23-13v-26Z"/>
+      <path d="m120 177 23 13v26l-23 13-23-13v-26Z"/>
+    </g>
+    <path d="m120 97 23 13v26l-23 13-23-13v-26Z" fill="#ffb629"/>
+  </g>
+  <path d="M344 69V251" stroke="#365367" stroke-width="2"/>
+  <text x="388" y="141" fill="#f2f7fa" font-family="Arial,Helvetica,sans-serif" font-size="69" font-weight="700" letter-spacing="-3">HoneyMind</text>
+  <text x="391" y="186" fill="#8edbd3" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" letter-spacing="1">EVIDENCE-FOCUSED HONEYPOT</text>
+  <text x="392" y="225" fill="#bfd0de" font-family="Arial,Helvetica,sans-serif" font-size="21">Local SSH and HTTP investigation workspace</text>
+</svg>
