@@ -1,0 +1,19 @@
+# --- Honeypot services ---
+paramiko==3.5.0            # SSH server implementation
+flask==3.1.0               # HTTP honeypot (week 4)
+
+# --- AI layer ---
+ollama==0.4.7              # local LLM client
+
+# --- Intelligence ---
+geoip2==4.8.1              # IP geolocation (MaxMind GeoLite2)
+
+# --- Presentation ---
+streamlit==1.41.1          # live dashboard
+plotly==5.24.1             # dashboard charts
+pandas==2.2.3              # dashboard data wrangling
+jinja2==3.1.5              # HTML threat-intel reports
+
+# --- Dev ---
+pytest==8.3.4
+waitress==3.0.2               # production WSGI server for the HTTP honeypot

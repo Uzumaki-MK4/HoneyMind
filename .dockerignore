@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!main.py
+!honeymind/
+!honeymind/**/*.py
+!honeymind/report/template.html
+!Dockerfile

@@ -1,0 +1,18 @@
+services:
+  honeymind:
+    build: .
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 64
+    ports: ["127.0.0.1:2222:2222", "127.0.0.1:8080:8080"]
+    volumes: ["evidence:/data"]
+    tmpfs: ["/tmp:size=16m,mode=1777"]
+    networks: [isolated]
+networks:
+  isolated:
+    internal: true
+volumes:
+  evidence:
